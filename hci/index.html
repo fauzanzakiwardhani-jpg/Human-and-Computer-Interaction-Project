@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR.COFFEE - Setiap Cangkir Bercerita</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MR.COFFEE</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#rewards" class="nav-link">Rewards</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Tentang Kami</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#order" class="nav-link">Pesan</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+<section id="home" class="banner">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+        <h1 class="banner-title">Setiap Cangkir Bercerita</h1>
+        <p class="banner-subtitle">Kopi buatan tangan dari biji terbaik dunia, disajikan di ruang tempat kreativitas mengalir</p>
+        <button class="btn btn-primary" onclick="scrollToSection('menu')">Jelajahi Menu Kami</button>
+    </div>
+</section>
+
+    <!-- Most Ordered Section -->
+    <section id="menu" class="most-ordered">
+        <div class="container">
+            <h2 class="section-title">Paling Dipesan</h2>
+            <div class="products-grid" id="products-grid">
+                <!-- Products akan dimuat oleh JavaScript -->
+            </div>
+            <div class="section-cta">
+                <button class="btn btn-secondary" onclick="alert('Halaman Menu akan segera hadir!')">
+                    Lihat Menu Lengkap
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section id="rewards" class="rewards">
+        <div class="container">
+            <h2 class="section-title">Rewards</h2>
+            <div class="rewards-content">
+                <div class="rewards-image">
+    <img src="assets/images/rewards/loyalty-card.jpg" alt="Kartu loyalitas kopi" class="reward-img">
+</div>
+                <div class="rewards-text">
+                    <h3 class="rewards-title">Beli 5 Gratis 1</h3>
+                    <p class="rewards-description">
+                        Bergabunglah dengan program loyalitas kami dan dapatkan reward untuk kecanduan kopi Anda! 
+                        Setiap 5 cangkir yang Anda beli, nikmati minuman gratis pilihan Anda. Ini adalah cara kami 
+                        mengucapkan terima kasih karena telah menjadi bagian dari komunitas kopi kami.
+                    </p>
+                    <button class="btn btn-primary" onclick="alert('Download aplikasi MR.COFFEE!')">
+                        Jelajahi Semua Rewards
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CEO & Founder Section -->
+    <section id="about" class="founder">
+        <div class="container">
+            <h2 class="section-title">Kenali Pendiri Kami</h2>
+            <div class="founder-content">
+                <div class="founder-image">
+    <img src="assets/images/about/susanto-liman.jpg" alt="Susanto Liman - CEO & Pendiri" class="founder-img">
+</div>
+                <div class="founder-text">
+                    <h3 class="founder-name">Susanto Liman</h3>
+                    <p class="founder-story">
+                        "Saya memulai MR.COFFEE dengan mimpi sederhana: menciptakan ruang di mana kopi bukan hanya minuman, 
+                        tetapi katalis untuk koneksi. Setiap biji yang kami pilih, setiap cangkir yang kami seduh, dan setiap 
+                        senyuman yang kami bagikan adalah bagian dari cerita kami. Di MR.COFFEE, kami percaya bahwa kopi yang 
+                        hebat menyatukan orang, memicu kreativitas, dan membuat setiap hari sedikit lebih cerah."
+                    </p>
+                    <button class="btn btn-primary" onclick="alert('Cerita lengkap akan segera hadir!')">
+                        Baca Cerita Kami
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">Pesan Sekarang</h2>
+            <div class="order-form-container">
+                <form class="order-form" id="order-form">
+                    <div class="form-group">
+                        <label for="customer-name">Nama Lengkap</label>
+                        <input type="text" id="customer-name" name="customerName" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-email">Email</label>
+                        <input type="email" id="customer-email" name="customerEmail" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-address">Alamat</label>
+                        <textarea id="customer-address" name="customerAddress" rows="3" required></textarea>
+                        <span class="error-message" id="address-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="add-ons">Add-ons</label>
+                        <select id="add-ons" name="addOns">
+                            <option value="">Pilih Add-ons (Opsional)</option>
+                            <option value="extra-shot">Extra Shot (+Rp 10.000)</option>
+                            <option value="extra-milk">Extra Milk (+Rp 5.000)</option>
+                            <option value="whipped-cream">Whipped Cream (+Rp 8.000)</option>
+                            <option value="vanilla-syrup">Vanilla Syrup (+Rp 7.000)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone-number">Nomor Telepon</label>
+                        <input type="tel" id="phone-number" name="phoneNumber" required>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                    
+                    <div class="order-summary">
+                        <h4>Ringkasan Pesanan</h4>
+                        <div id="cart-items">
+                            <p>Belum ada item dipilih</p>
+                        </div>
+                        <div class="total-price">
+                            <strong>Total: <span id="total-price">Rp 0</span></strong>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large">
+                        Pesan Sekarang
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="newsletter-title">Bergabung dengan Komunitas Kopi Kami</h2>
+            <p class="newsletter-subtitle">
+                Berlangganan newsletter kami untuk penawaran eksklusif, tips menyeduh, dan cerita dari perjalanan kopi kami.
+            </p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Alamat email Anda" class="newsletter-input" id="newsletter-email" required>
+                <button type="submit" class="btn btn-accent">Berlangganan</button>
+            </form>
+            <div class="newsletter-message" id="newsletter-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MR.COFFEE</h3>
+                    <p>Tempat di mana setiap cangkir bercerita dan kreativitas mengalir.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#menu">Menu Lengkap</a></li>
+                        <li><a href="#rewards">Rewards</a></li>
+                        <li><a href="#order">Pesan Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Tentang</h4>
+                    <ul>
+                        <li><a href="#about">Cerita Kami</a></li>
+                        <li><a href="#about">Misi</a></li>
+                        <li><a href="#about">Visi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p>Email: hello@mrcoffee.id</p>
+                    <p>Telepon: (021) 1234-5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MR.COFFEE. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
